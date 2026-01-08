@@ -2,7 +2,7 @@
 <img src="https://cdn.modrinth.com/data/cached_images/685fb5a91b1ebc28583b5ac500a645fc514b77eb.png" width=250 height=250 alt="Pooms"></center>
 
 # Pooms' Modpack
-Please report issues in the issues tab of this repository
+Please report issues in the issues tab of this repository. Flashback has not been included in this repository due to size limitations (its really big for some reason)
 
 ## 📦 About This Modpack
 
